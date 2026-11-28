@@ -2,7 +2,7 @@
 
 Sistema de internación de la Clínica UCEBOL que reemplaza el módulo del proveedor: tablero de camas en tiempo real, ingreso, registro por turno de enfermería (signos, notas, procedimientos, medicación contra orden médica), traslados, alta y reportes por turno y responsable.
 
-**Estado:** planificado. Todavía no hay código; el plan está listo para la fase 1.
+**Estado:** archivado (solo lectura). Se cerró en la etapa de plan: tiene el PRD y las decisiones de arquitectura, pero no tiene código.
 
 ## Documentos
 
